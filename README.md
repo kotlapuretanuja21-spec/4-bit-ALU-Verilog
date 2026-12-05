@@ -35,6 +35,29 @@ All four operations were tested using a Verilog testbench.
 - Icarus Verilog
 - EPWave
 
+- ## Self-Checking Testbench
+
+The ALU is verified using a self-checking Verilog testbench.
+
+The testbench automatically compares the actual output with the expected output and reports PASS or FAIL.
+
+### Test Results
+
+| Operation | Expected Result | Status |
+|---|---|---|
+| Addition | 3 + 2 = 5 | PASS |
+| Subtraction | 5 - 2 = 3 | PASS |
+| AND | 1100 AND 1010 = 1000 | PASS |
+| OR | 1100 OR 1010 = 1110 | PASS |
+
+### Verification Summary
+
+- Total PASS = 4
+- Total FAIL = 0
+- All test cases passed successfully.
+
+This project demonstrates basic RTL design, functional verification, and simulation using Verilog HDL.
+
 ## Author
 Tanuja Kotlapure
 
